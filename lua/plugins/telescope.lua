@@ -12,13 +12,13 @@ return {
     },
   },
   keys = {
-    { "<leader>ff", "<cmd>Telescope find_files<CR>",              desc = "Find files" },
-    { "<leader>fg", "<cmd>Telescope live_grep<CR>",               desc = "Live grep" },
-    { "<leader>fb", "<cmd>Telescope buffers<CR>",                 desc = "Buffers" },
-    { "<leader>fh", "<cmd>Telescope help_tags<CR>",               desc = "Help tags" },
-    { "<leader>fd", "<cmd>Telescope diagnostics<CR>",             desc = "Diagnostics" },
-    { "<leader>fr", "<cmd>Telescope oldfiles<CR>",                desc = "Recent files" },
-    { "<leader>fs", "<cmd>Telescope lsp_document_symbols<CR>",    desc = "Document symbols" },
+    { "<leader>ff", "<cmd>Telescope find_files<CR>",           desc = "Find files" },
+    { "<leader>fg", "<cmd>Telescope live_grep<CR>",            desc = "Live grep" },
+    { "<leader>fb", "<cmd>Telescope buffers<CR>",              desc = "Buffers" },
+    { "<leader>fh", "<cmd>Telescope help_tags<CR>",            desc = "Help tags" },
+    { "<leader>fd", "<cmd>Telescope diagnostics<CR>",          desc = "Diagnostics" },
+    { "<leader>fr", "<cmd>Telescope oldfiles<CR>",             desc = "Recent files" },
+    { "<leader>fs", "<cmd>Telescope lsp_document_symbols<CR>", desc = "Document symbols" },
   },
   config = function()
     local telescope = require("telescope")
@@ -27,9 +27,7 @@ return {
     telescope.setup({
       defaults = {
         path_display = { "smart" },
-        -- Disable treesitter-based previewer highlighting.
-        -- vim.treesitter.language.ft_to_lang() was removed in Neovim 0.10;
-        -- Telescope HEAD hasn't patched all call sites yet.
+
         preview = {
           treesitter = false,
         },

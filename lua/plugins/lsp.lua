@@ -7,7 +7,7 @@ return {
       { "williamboman/mason.nvim", config = true },
       "williamboman/mason-lspconfig.nvim",
       -- Useful status updates for LSP (requires nvim-notify or similar, optional)
-      { "j-hui/fidget.nvim", opts = {} },
+      { "j-hui/fidget.nvim",       opts = {} },
     },
     config = function()
       -- Called every time an LSP attaches to a buffer
@@ -18,12 +18,12 @@ return {
             vim.keymap.set("n", keys, func, { buffer = event.buf, desc = "LSP: " .. desc })
           end
 
-          map("gd", vim.lsp.buf.definition,        "Go to definition")
-          map("gD", vim.lsp.buf.declaration,       "Go to declaration")
-          map("gr", vim.lsp.buf.references,        "Go to references")
-          map("gi", vim.lsp.buf.implementation,    "Go to implementation")
-          map("K",  vim.lsp.buf.hover,             "Hover docs")
-          map("<leader>rn", vim.lsp.buf.rename,    "Rename symbol")
+          map("gd", vim.lsp.buf.definition, "Go to definition")
+          map("gD", vim.lsp.buf.declaration, "Go to declaration")
+          map("gr", vim.lsp.buf.references, "Go to references")
+          map("gi", vim.lsp.buf.implementation, "Go to implementation")
+          map("K", vim.lsp.buf.hover, "Hover docs")
+          map("<leader>rn", vim.lsp.buf.rename, "Rename symbol")
           map("<leader>ca", vim.lsp.buf.code_action, "Code action")
           map("<leader>lf", function() vim.lsp.buf.format({ async = true }) end, "Format buffer")
         end,

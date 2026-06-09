@@ -20,13 +20,13 @@ return {
   -- Statusline
   {
     "nvim-lualine/lualine.nvim",
-    dependencies = { "nvim-tree/nvim-web-devicons" },
     opts = {
       options = {
         theme = "tokyonight",
         globalstatus = true, -- single statusline across all splits
         component_separators = "|",
         section_separators = "",
+        icons_enabled = false,
       },
       sections = {
         lualine_a = { "mode" },
