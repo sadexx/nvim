@@ -25,7 +25,8 @@ return {
           map("K", vim.lsp.buf.hover, "Hover docs")
           map("<leader>rn", vim.lsp.buf.rename, "Rename symbol")
           map("<leader>ca", vim.lsp.buf.code_action, "Code action")
-          map("<leader>lf", function() vim.lsp.buf.format({ async = true }) end, "Format buffer")
+          map("<leader>lf", function() require("conform").format({ async = true, lsp_format = "fallback" }) end,
+            "Format buffer")
         end,
       })
 
@@ -58,6 +59,8 @@ return {
             },
           },
         },
+        -- JSON
+        jsonls = {},
       }
 
       require("mason").setup()
